@@ -1,0 +1,15 @@
+{
+  "terminal.integrated.env.linux": {
+    "NVM_DIR": "${env:HOME}/.nvm",
+    "PATH": "${env:HOME}/.nvm/versions/node/v24.11.0/bin:${env:PATH}"
+  },
+  "terminal.integrated.profiles.linux": {
+    "bash-with-nvm": {
+      "path": "bash",
+      "args": [
+        "-c",
+        "source ~/.nvm/nvm.sh && exec bash"
+      ]
+    }
+  }
+}
